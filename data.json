@@ -1,5 +1,5 @@
 {
-"maj": "2026-11-28T05:49:49+00:00",
+"maj": "2026-11-29T05:49:05+00:00",
 "items": [
 {
 "id": "judilibre:6b08099e6c2e1778122a7bd9",
@@ -90575,6 +90575,15 @@
 "titre": "JORF n°0278 du 28 novembre 2026",
 "matiere": "Journal officiel",
 "url": "https://www.legifrance.gouv.fr/jorf/id/JORFCONT000055158798",
+"resume": "Numéro du Journal officiel de la République française."
+},
+{
+"id": "jorf:JORFCONT000055160035",
+"source": "Journal officiel",
+"date": null,
+"titre": "JORF n°0279 du 29 novembre 2026",
+"matiere": "Journal officiel",
+"url": "https://www.legifrance.gouv.fr/jorf/id/JORFCONT000055160035",
 "resume": "Numéro du Journal officiel de la République française."
 }
 ]
