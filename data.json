@@ -1,6 +1,24 @@
 {
-"maj": "2026-12-01T07:05:00+00:00",
+"maj": "2026-12-02T07:04:27+00:00",
 "items": [
+{
+"id": "judilibre:6b0ed5ff6c2e1778126b6ac5",
+"source": "Judilibre",
+"date": "2026-12-01",
+"titre": "Selon l'article 6 du règlement (UE) n° 995/2010 du Parlement européen et du Conseil du 20 octobre 2010, le système de diligence raisonnée qui doit être mis en place par tout opérateur commercialisant du bois sur le march",
+"matiere": "Pénal",
+"url": "https://www.courdecassation.fr/decision/6b0ed5ff6c2e1778126b6ac5",
+"resume": "cc – chambre cr"
+},
+{
+"id": "judilibre:6b0ed6036c2e1778126b6ae4",
+"source": "Judilibre",
+"date": "2026-12-01",
+"titre": "Selon l'article 6 du règlement (UE) n° 995/2010 du Parlement européen et du Conseil du 20 octobre 2010, le système de diligence raisonnée (SDR) qui doit être mis en place par tout opérateur commercialisant du bois sur le",
+"matiere": "Pénal",
+"url": "https://www.courdecassation.fr/decision/6b0ed6036c2e1778126b6ae4",
+"resume": "cc – chambre cr"
+},
 {
 "id": "judilibre:6b08099e6c2e1778122a7bd9",
 "source": "Judilibre",
@@ -90593,6 +90611,15 @@
 "titre": "JORF n°0280 du 1 décembre 2026",
 "matiere": "Journal officiel",
 "url": "https://www.legifrance.gouv.fr/jorf/id/JORFCONT000055167883",
+"resume": "Numéro du Journal officiel de la République française."
+},
+{
+"id": "jorf:JORFCONT000055175064",
+"source": "Journal officiel",
+"date": null,
+"titre": "JORF n°0281 du 2 décembre 2026",
+"matiere": "Journal officiel",
+"url": "https://www.legifrance.gouv.fr/jorf/id/JORFCONT000055175064",
 "resume": "Numéro du Journal officiel de la République française."
 }
 ]
