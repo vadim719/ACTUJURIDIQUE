@@ -1,6 +1,105 @@
 {
-"maj": "2026-12-03T07:16:41+00:00",
+"maj": "2026-12-04T13:58:54+00:00",
 "items": [
+{
+"id": "judilibre:6b11413c6c2e177812822288",
+"source": "Judilibre",
+"date": "2026-12-03",
+"titre": "Fait une exacte application des articles L. 1242-12 et L. 4154-3 du code du travail, la cour d'appel qui retient qu'un employeur n'est pas fondé à se prévaloir de l'absence de signature par son salarié d'un contrat à dur",
+"matiere": "Civil",
+"url": "https://www.courdecassation.fr/decision/6b11413c6c2e177812822288",
+"resume": "cc – chambre civ2"
+},
+{
+"id": "judilibre:6b1141356c2e1778128220db",
+"source": "Judilibre",
+"date": "2026-12-03",
+"titre": "Décision n° 24-13.848 (cc)",
+"matiere": "Civil",
+"url": "https://www.courdecassation.fr/decision/6b1141356c2e1778128220db",
+"resume": "cc – chambre civ2"
+},
+{
+"id": "judilibre:6b1141466c2e17781282248f",
+"source": "Judilibre",
+"date": "2026-12-03",
+"titre": "L'équivalence instituée par l'article R. 313-8 du code de la sécurité sociale, pour chaque journée indemnisée au titre de l'invalidité, n'a pour but que de permettre à l'assuré qui, malgré son incapacité, a poursuivi une",
+"matiere": "Civil",
+"url": "https://www.courdecassation.fr/decision/6b1141466c2e17781282248f",
+"resume": "cc – chambre civ2"
+},
+{
+"id": "judilibre:6b1141326c2e177812822029",
+"source": "Judilibre",
+"date": "2026-12-03",
+"titre": "Décision n° 24-15.778 (cc)",
+"matiere": "Civil",
+"url": "https://www.courdecassation.fr/decision/6b1141326c2e177812822029",
+"resume": "cc – chambre civ2"
+},
+{
+"id": "judilibre:6b11412e6c2e177812821f59",
+"source": "Judilibre",
+"date": "2026-12-03",
+"titre": "Décision n° 23-17.934 (cc)",
+"matiere": "Civil",
+"url": "https://www.courdecassation.fr/decision/6b11412e6c2e177812821f59",
+"resume": "cc – chambre civ2"
+},
+{
+"id": "judilibre:6b1141246c2e177812821d1b",
+"source": "Judilibre",
+"date": "2026-12-03",
+"titre": "La conclusion d'un bail emphytéotique sur un fonds bénéficiant d'une servitude n'a pas pour effet de priver le propriétaire du fonds servant de son droit d'agir contre le propriétaire du fonds dominant en paiement des fr",
+"matiere": "Immobilier",
+"url": "https://www.courdecassation.fr/decision/6b1141246c2e177812821d1b",
+"resume": "cc – chambre civ3"
+},
+{
+"id": "judilibre:6b1141286c2e177812821d7f",
+"source": "Judilibre",
+"date": "2026-12-03",
+"titre": "Il résulte de l'avis de la chambre sociale (Soc., 9 juillet 2026, pourvoi n° 23-22.075) que la société Compagnie nationale du Rhône était soumise, au titre des années 2011 à 2013, à l'obligation d'engager une négociation",
+"matiere": "Civil",
+"url": "https://www.courdecassation.fr/decision/6b1141286c2e177812821d7f",
+"resume": "cc – chambre civ2"
+},
+{
+"id": "judilibre:6b1141426c2e1778128223dc",
+"source": "Judilibre",
+"date": "2026-12-03",
+"titre": "Décision n° 24-13.459 (cc)",
+"matiere": "Civil",
+"url": "https://www.courdecassation.fr/decision/6b1141426c2e1778128223dc",
+"resume": "cc – chambre civ2"
+},
+{
+"id": "judilibre:6b11413f6c2e17781282233f",
+"source": "Judilibre",
+"date": "2026-12-03",
+"titre": "Décision n° 24-12.051 (cc)",
+"matiere": "Civil",
+"url": "https://www.courdecassation.fr/decision/6b11413f6c2e17781282233f",
+"resume": "cc – chambre civ2"
+},
+{
+"id": "judilibre:6b1141386c2e1778128221ac",
+"source": "Judilibre",
+"date": "2026-12-03",
+"titre": "Décision n° 24-16.520 (cc)",
+"matiere": "Civil",
+"url": "https://www.courdecassation.fr/decision/6b1141386c2e1778128221ac",
+"resume": "cc – chambre civ2"
+},
+{
+"id": "judilibre:6b11412b6c2e177812821e6e",
+"source": "Judilibre",
+"date": "2026-12-03",
+"titre": "Décision n° 23-22.243 (cc)",
+"matiere": "Civil",
+"url": "https://www.courdecassation.fr/decision/6b11412b6c2e177812821e6e",
+"resume": "cc – chambre civ2"
+},
 {
 "id": "judilibre:6b0ff2976c2e1778127538cf",
 "source": "Judilibre",
@@ -90728,6 +90827,15 @@
 "titre": "JORF n°0282 du 3 décembre 2026",
 "matiere": "Journal officiel",
 "url": "https://www.legifrance.gouv.fr/jorf/id/JORFCONT000055177219",
+"resume": "Numéro du Journal officiel de la République française."
+},
+{
+"id": "jorf:JORFCONT000055181771",
+"source": "Journal officiel",
+"date": null,
+"titre": "JORF n°0283 du 4 décembre 2026",
+"matiere": "Journal officiel",
+"url": "https://www.legifrance.gouv.fr/jorf/id/JORFCONT000055181771",
 "resume": "Numéro du Journal officiel de la République française."
 }
 ]
