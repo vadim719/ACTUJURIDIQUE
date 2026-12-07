@@ -1,6 +1,15 @@
 {
-"maj": "2026-12-06T14:08:24+00:00",
+"maj": "2026-12-07T16:36:30+00:00",
 "items": [
+{
+"id": "judilibre:6b1305d46c2e17781294c752",
+"source": "Judilibre",
+"date": "2026-12-04",
+"titre": "La Cour de justice de l'Union européenne a dit pour droit (CJUE, arrêt du 19 mai 2026, C-350/24) que l'article 288 TFUE doit être interprété en ce sens que lorsque la juridiction d'un État membre interprète et applique l",
+"matiere": "union europeenne",
+"url": "https://www.courdecassation.fr/decision/6b1305d46c2e17781294c752",
+"resume": "cc – chambre pl"
+},
 {
 "id": "judilibre:6b11413c6c2e177812822288",
 "source": "Judilibre",
