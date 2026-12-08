@@ -1,6 +1,42 @@
 {
-"maj": "2026-12-07T16:36:30+00:00",
+"maj": "2026-12-08T16:10:27+00:00",
 "items": [
+{
+"id": "judilibre:6b17c45a6c2e177812b6d711",
+"source": "Judilibre",
+"date": "2026-12-08",
+"titre": "Commet le délit de détournement d'objet placé sous main de justice le prévenu qui, alors qu'il a connaissance de la décision de saisie du juge des libertés et de la détention des sommes figurant sur le compte de la socié",
+"matiere": "Pénal",
+"url": "https://www.courdecassation.fr/decision/6b17c45a6c2e177812b6d711",
+"resume": "cc – chambre cr"
+},
+{
+"id": "judilibre:6b17c45e6c2e177812b6d72a",
+"source": "Judilibre",
+"date": "2026-12-08",
+"titre": "Décision n° 25-86.724 (cc)",
+"matiere": "Pénal",
+"url": "https://www.courdecassation.fr/decision/6b17c45e6c2e177812b6d72a",
+"resume": "cc – chambre cr"
+},
+{
+"id": "judilibre:6b17c4646c2e177812b6d761",
+"source": "Judilibre",
+"date": "2026-12-08",
+"titre": "Décision n° 26-81.095 (cc)",
+"matiere": "Pénal",
+"url": "https://www.courdecassation.fr/decision/6b17c4646c2e177812b6d761",
+"resume": "cc – chambre cr"
+},
+{
+"id": "judilibre:6b17c4616c2e177812b6d746",
+"source": "Judilibre",
+"date": "2026-12-08",
+"titre": "Il se déduit de l'article 9-3 du code de procédure pénale que la prescription trimestrielle prévue par l'article 65 de la loi du 29 juillet 1881 sur la liberté de la presse est suspendue entre la date de délivrance du ré",
+"matiere": "Pénal",
+"url": "https://www.courdecassation.fr/decision/6b17c4616c2e177812b6d746",
+"resume": "cc – chambre cr"
+},
 {
 "id": "judilibre:6b1305d46c2e17781294c752",
 "source": "Judilibre",
@@ -90863,6 +90899,15 @@
 "titre": "JORF n°0285 du 6 décembre 2026",
 "matiere": "Journal officiel",
 "url": "https://www.legifrance.gouv.fr/jorf/id/JORFCONT000055195520",
+"resume": "Numéro du Journal officiel de la République française."
+},
+{
+"id": "jorf:JORFCONT000055201703",
+"source": "Journal officiel",
+"date": null,
+"titre": "JORF n°0286 du 8 décembre 2026",
+"matiere": "Journal officiel",
+"url": "https://www.legifrance.gouv.fr/jorf/id/JORFCONT000055201703",
 "resume": "Numéro du Journal officiel de la République française."
 }
 ]
