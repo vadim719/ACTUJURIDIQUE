@@ -1,6 +1,186 @@
 {
-"maj": "2026-12-08T16:10:27+00:00",
+"maj": "2026-12-09T18:39:07+00:00",
 "items": [
+{
+"id": "judilibre:6b192fa56c2e177812c65261",
+"source": "Judilibre",
+"date": "2026-12-09",
+"titre": "Décision n° 25-88.157 (cc)",
+"matiere": "Pénal",
+"url": "https://www.courdecassation.fr/decision/6b192fa56c2e177812c65261",
+"resume": "cc – chambre cr"
+},
+{
+"id": "judilibre:6b192f9c6c2e177812c651fb",
+"source": "Judilibre",
+"date": "2026-12-09",
+"titre": "Décision n° 26-82.942 (cc)",
+"matiere": "Pénal",
+"url": "https://www.courdecassation.fr/decision/6b192f9c6c2e177812c651fb",
+"resume": "cc – chambre cr"
+},
+{
+"id": "judilibre:6b192dc76c2e177812c63c2e",
+"source": "Judilibre",
+"date": "2026-12-09",
+"titre": "Ne peut être qualifiée de condition potestative au sens de l'article 1304-2 du code civil, dans sa rédaction issue de l'ordonnance du 10 février 2016, la clause qui se borne à conférer à l'une des parties la faculté de m",
+"matiere": "Commercial",
+"url": "https://www.courdecassation.fr/decision/6b192dc76c2e177812c63c2e",
+"resume": "cc – chambre comm"
+},
+{
+"id": "judilibre:6b192dc46c2e177812c63c15",
+"source": "Judilibre",
+"date": "2026-12-09",
+"titre": "Il résulte de l'article L. 172-28 du code des assurances qu'il incombe à l'assureur qui se prévaut de la déchéance de garantie prévue par ce texte en cas de déclaration de sinistre inexacte faite de mauvaise foi par l'as",
+"matiere": "Commercial",
+"url": "https://www.courdecassation.fr/decision/6b192dc46c2e177812c63c15",
+"resume": "cc – chambre comm"
+},
+{
+"id": "judilibre:6b192dc16c2e177812c63bf2",
+"source": "Judilibre",
+"date": "2026-12-09",
+"titre": "L'action en contestation d'honoraires d'avocats étant réservées à ces derniers et à leurs clients, le contrôleur, désigné dans la procédure collective, n'est pas recevable à intervenir volontairement devant le bâtonnier ",
+"matiere": "Commercial",
+"url": "https://www.courdecassation.fr/decision/6b192dc16c2e177812c63bf2",
+"resume": "cc – chambre comm"
+},
+{
+"id": "judilibre:6b192dbe6c2e177812c63b66",
+"source": "Judilibre",
+"date": "2026-12-09",
+"titre": "Il résulte des articles L. 643-11, I, 2°, et L. 643-11, V, du code de commerce qu'après la clôture d'une liquidation judiciaire pour insuffisance d'actifs, le droit de reprise des poursuites individuelles d'un créancier,",
+"matiere": "Commercial",
+"url": "https://www.courdecassation.fr/decision/6b192dbe6c2e177812c63b66",
+"resume": "cc – chambre comm"
+},
+{
+"id": "judilibre:6b192db86c2e177812c639da",
+"source": "Judilibre",
+"date": "2026-12-09",
+"titre": "Aux termes de l'article 562 du code de procédure civile, dans sa rédaction issue du décret n°2017-891 du 6 mai 2017, l'appel défère à la cour la connaissance des chefs de jugement qu'il critique expressément et de ceux q",
+"matiere": "Travail",
+"url": "https://www.courdecassation.fr/decision/6b192db86c2e177812c639da",
+"resume": "cc – chambre soc"
+},
+{
+"id": "judilibre:6b192da66c2e177812c635ce",
+"source": "Judilibre",
+"date": "2026-12-09",
+"titre": "Il résulte de l'article L. 2132-3 du code du travail qu'un syndicat peut agir en justice pour faire reconnaître l'existence d'une irrégularité commise par l'employeur au regard de dispositions légales, réglementaires ou ",
+"matiere": "Travail",
+"url": "https://www.courdecassation.fr/decision/6b192da66c2e177812c635ce",
+"resume": "cc – chambre soc"
+},
+{
+"id": "judilibre:6b192fa96c2e177812c65296",
+"source": "Judilibre",
+"date": "2026-12-09",
+"titre": "La présence de l'accusé est indispensable au cours de la totalité des débats de la cour d'assises, sauf exception prévue par la loi. La nullité qui résulte de la méconnaissance de ce principe n'est pas d'ordre public et ",
+"matiere": "Pénal",
+"url": "https://www.courdecassation.fr/decision/6b192fa96c2e177812c65296",
+"resume": "cc – chambre cr"
+},
+{
+"id": "judilibre:6b192fa16c2e177812c65245",
+"source": "Judilibre",
+"date": "2026-12-09",
+"titre": "1/ Le cumul des qualifications de mise en danger de la personne d'autrui, et de destruction, dégradation ou détérioration commise sans moyen dangereux est autorisé, dès lors qu'aucune d'entre elles ne constitue une modal",
+"matiere": "Pénal",
+"url": "https://www.courdecassation.fr/decision/6b192fa16c2e177812c65245",
+"resume": "cc – chambre cr"
+},
+{
+"id": "judilibre:6b192de46c2e177812c63d49",
+"source": "Judilibre",
+"date": "2026-12-09",
+"titre": "Décision n° 25-20.218 (cc)",
+"matiere": "Famille et civil",
+"url": "https://www.courdecassation.fr/decision/6b192de46c2e177812c63d49",
+"resume": "cc – chambre civ1"
+},
+{
+"id": "judilibre:6b192dd56c2e177812c63cc5",
+"source": "Judilibre",
+"date": "2026-12-09",
+"titre": "L'article 841 du code civil, selon lequel le tribunal du lieu d'ouverture de la succession est exclusivement compétent pour connaître de l'action en partage et des contestations qui s'élèvent soit à l'occasion du maintie",
+"matiere": "Famille et civil",
+"url": "https://www.courdecassation.fr/decision/6b192dd56c2e177812c63cc5",
+"resume": "cc – chambre civ1"
+},
+{
+"id": "judilibre:6b192dcd6c2e177812c63c78",
+"source": "Judilibre",
+"date": "2026-12-09",
+"titre": "La créance résultant d'un contrat de mandat de gestion immobilière faisant obligation au mandataire de reverser au mandant, chaque mois, les fonds détenus, est à exécution successive. En application des articles L. 112-1",
+"matiere": "Commercial",
+"url": "https://www.courdecassation.fr/decision/6b192dcd6c2e177812c63c78",
+"resume": "cc – chambre comm"
+},
+{
+"id": "judilibre:6b192dca6c2e177812c63c59",
+"source": "Judilibre",
+"date": "2026-12-09",
+"titre": "Lorsque le tribunal de la procédure collective est saisi par le mandataire judiciaire ou l'administrateur judiciaire d'une requête en conversion du redressement judiciaire en liquidation judiciaire, la mention, dans le j",
+"matiere": "Commercial",
+"url": "https://www.courdecassation.fr/decision/6b192dca6c2e177812c63c59",
+"resume": "cc – chambre comm"
+},
+{
+"id": "judilibre:6b192dbb6c2e177812c63ac0",
+"source": "Judilibre",
+"date": "2026-12-09",
+"titre": "Il résulte des articles 32 et 117 du code de procédure civile qu'est irrecevable toute prétention émise contre une personne dépourvue du droit d'agir et que cette situation n'est pas susceptible d'être régularisée lorsqu",
+"matiere": "Travail",
+"url": "https://www.courdecassation.fr/decision/6b192dbb6c2e177812c63ac0",
+"resume": "cc – chambre soc"
+},
+{
+"id": "judilibre:6b192db36c2e177812c63851",
+"source": "Judilibre",
+"date": "2026-12-09",
+"titre": "Une demande tendant à voir juger qu'un licenciement est dépourvu de cause réelle et sérieuse présente un caractère indéterminé.\nLe jugement statuant sur cette demande, fût-il inexactement qualifié en dernier ressort, est",
+"matiere": "Travail",
+"url": "https://www.courdecassation.fr/decision/6b192db36c2e177812c63851",
+"resume": "cc – chambre soc"
+},
+{
+"id": "judilibre:6b192daa6c2e177812c635eb",
+"source": "Judilibre",
+"date": "2026-12-09",
+"titre": "Premier moyen :\nIl appartient au juge, en cas de litige, d'apprécier la nécessité des expertises comptables décidées par le comité social et économique dans le cadre des consultations relatives aux orientations stratégiq",
+"matiere": "Travail",
+"url": "https://www.courdecassation.fr/decision/6b192daa6c2e177812c635eb",
+"resume": "cc – chambre soc"
+},
+{
+"id": "judilibre:6b192dd96c2e177812c63ce4",
+"source": "Judilibre",
+"date": "2026-12-09",
+"titre": "Il résulte des règles qui régissent la clause de tontine, ou clause d'accroissement, qu'elle prend fin au décès du premier des acquéreurs ou, s'ils sont plusieurs, de l'avant-dernier, et est exclusive de l'indivision, la",
+"matiere": "Famille et civil",
+"url": "https://www.courdecassation.fr/decision/6b192dd96c2e177812c63ce4",
+"resume": "cc – chambre civ1"
+},
+{
+"id": "judilibre:6b192dd16c2e177812c63ca1",
+"source": "Judilibre",
+"date": "2026-12-09",
+"titre": "Décision n° 25-19.297 (cc)",
+"matiere": "Famille et civil",
+"url": "https://www.courdecassation.fr/decision/6b192dd16c2e177812c63ca1",
+"resume": "cc – chambre civ1"
+},
+{
+"id": "judilibre:6b192db06c2e177812c6378d",
+"source": "Judilibre",
+"date": "2026-12-09",
+"titre": "Aux termes de l'article 624 du code de procédure civile, la portée de la cassation est déterminée par le dispositif de l'arrêt qui la prononce. Elle s'étend également à l'ensemble des dispositions du jugement ayant un li",
+"matiere": "Travail",
+"url": "https://www.courdecassation.fr/decision/6b192db06c2e177812c6378d",
+"resume": "cc – chambre soc"
+},
 {
 "id": "judilibre:6b17c45a6c2e177812b6d711",
 "source": "Judilibre",
@@ -35,6 +215,15 @@
 "titre": "Il se déduit de l'article 9-3 du code de procédure pénale que la prescription trimestrielle prévue par l'article 65 de la loi du 29 juillet 1881 sur la liberté de la presse est suspendue entre la date de délivrance du ré",
 "matiere": "Pénal",
 "url": "https://www.courdecassation.fr/decision/6b17c4616c2e177812b6d746",
+"resume": "cc – chambre cr"
+},
+{
+"id": "judilibre:6b192f996c2e177812c651dc",
+"source": "Judilibre",
+"date": "2026-12-08",
+"titre": "Décision n° 26-86.141 (cc)",
+"matiere": "Pénal",
+"url": "https://www.courdecassation.fr/decision/6b192f996c2e177812c651dc",
 "resume": "cc – chambre cr"
 },
 {
@@ -90908,6 +91097,15 @@
 "titre": "JORF n°0286 du 8 décembre 2026",
 "matiere": "Journal officiel",
 "url": "https://www.legifrance.gouv.fr/jorf/id/JORFCONT000055201703",
+"resume": "Numéro du Journal officiel de la République française."
+},
+{
+"id": "jorf:JORFCONT000055207603",
+"source": "Journal officiel",
+"date": null,
+"titre": "JORF n°0287 du 9 décembre 2026",
+"matiere": "Journal officiel",
+"url": "https://www.legifrance.gouv.fr/jorf/id/JORFCONT000055207603",
 "resume": "Numéro du Journal officiel de la République française."
 }
 ]
