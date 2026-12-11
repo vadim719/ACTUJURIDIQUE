@@ -1,5 +1,5 @@
 {
-"maj": "2026-12-10T20:32:04+00:00",
+"maj": "2026-12-11T21:39:40+00:00",
 "items": [
 {
 "id": "judilibre:6b1a7f1b6c2e177812d81af2",
@@ -81,6 +81,15 @@
 "matiere": "Immobilier",
 "url": "https://www.courdecassation.fr/decision/6b1a7f076c2e177812d81a09",
 "resume": "cc – chambre civ3"
+},
+{
+"id": "judilibre:6b1a84426c2e177812d85a03",
+"source": "Judilibre",
+"date": "2026-12-10",
+"titre": "Décision n° 23-21.905 (cc)",
+"matiere": "Civil",
+"url": "https://www.courdecassation.fr/decision/6b1a84426c2e177812d85a03",
+"resume": "cc – chambre civ2"
 },
 {
 "id": "judilibre:6b192fa56c2e177812c65261",
@@ -91259,6 +91268,15 @@
 "titre": "JORF n°0288 du 10 décembre 2026",
 "matiere": "Journal officiel",
 "url": "https://www.legifrance.gouv.fr/jorf/id/JORFCONT000055222128",
+"resume": "Numéro du Journal officiel de la République française."
+},
+{
+"id": "jorf:JORFCONT000055233345",
+"source": "Journal officiel",
+"date": null,
+"titre": "JORF n°0289 du 11 décembre 2026",
+"matiere": "Journal officiel",
+"url": "https://www.legifrance.gouv.fr/jorf/id/JORFCONT000055233345",
 "resume": "Numéro du Journal officiel de la République française."
 }
 ]
