@@ -1,6 +1,15 @@
 {
-"maj": "2026-12-14T21:56:53+00:00",
+"maj": "2026-12-16T00:53:33+00:00",
 "items": [
+{
+"id": "judilibre:6b2107286c2e17781217ce7d",
+"source": "Judilibre",
+"date": "2026-12-15",
+"titre": "Pour évaluer un préjudice écologique, les juges, qui apprécient souverainement la méthode de calcul qui leur apparaît la plus adaptée, n'ont pas à rappeler l'affectation, prévue par l'article 1249 du code civil, des somm",
+"matiere": "Pénal",
+"url": "https://www.courdecassation.fr/decision/6b2107286c2e17781217ce7d",
+"resume": "cc – chambre cr"
+},
 {
 "id": "judilibre:6b1a7f1b6c2e177812d81af2",
 "source": "Judilibre",
@@ -91295,6 +91304,24 @@
 "titre": "JORF n°0291 du 13 décembre 2026",
 "matiere": "Journal officiel",
 "url": "https://www.legifrance.gouv.fr/jorf/id/JORFCONT000055241084",
+"resume": "Numéro du Journal officiel de la République française."
+},
+{
+"id": "jorf:JORFCONT000055259526",
+"source": "Journal officiel",
+"date": null,
+"titre": "JORF n°0293 du 16 décembre 2026",
+"matiere": "Journal officiel",
+"url": "https://www.legifrance.gouv.fr/jorf/id/JORFCONT000055259526",
+"resume": "Numéro du Journal officiel de la République française."
+},
+{
+"id": "jorf:JORFCONT000055253063",
+"source": "Journal officiel",
+"date": null,
+"titre": "JORF n°0292 du 15 décembre 2026",
+"matiere": "Journal officiel",
+"url": "https://www.legifrance.gouv.fr/jorf/id/JORFCONT000055253063",
 "resume": "Numéro du Journal officiel de la République française."
 }
 ]
