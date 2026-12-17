@@ -1,5 +1,5 @@
 {
-"maj": "2026-12-16T15:45:10+00:00",
+"maj": "2026-12-17T11:25:33+00:00",
 "items": [
 {
 "id": "judilibre:6b225c2f6c2e177812258fca",
@@ -144,6 +144,78 @@
 "matiere": "Travail",
 "url": "https://www.courdecassation.fr/decision/6b225c0c6c2e1778122589ee",
 "resume": "cc – chambre soc"
+},
+{
+"id": "judilibre:6b23bb636c2e17781235dd79",
+"source": "Judilibre",
+"date": "2026-12-16",
+"titre": "Décision n° 26-84.738 (cc)",
+"matiere": "Pénal",
+"url": "https://www.courdecassation.fr/decision/6b23bb636c2e17781235dd79",
+"resume": "cc – chambre cr"
+},
+{
+"id": "judilibre:6b23bb5d6c2e17781235dd08",
+"source": "Judilibre",
+"date": "2026-12-16",
+"titre": "Décision n° 26-84.738 (cc)",
+"matiere": "Pénal",
+"url": "https://www.courdecassation.fr/decision/6b23bb5d6c2e17781235dd08",
+"resume": "cc – chambre cr"
+},
+{
+"id": "judilibre:6b23bb6e6c2e17781235de45",
+"source": "Judilibre",
+"date": "2026-12-16",
+"titre": "Décision n° 26-84.738 (cc)",
+"matiere": "Pénal",
+"url": "https://www.courdecassation.fr/decision/6b23bb6e6c2e17781235de45",
+"resume": "cc – chambre cr"
+},
+{
+"id": "judilibre:6b23bb6b6c2e17781235de17",
+"source": "Judilibre",
+"date": "2026-12-16",
+"titre": "Décision n° 26-84.738 (cc)",
+"matiere": "Pénal",
+"url": "https://www.courdecassation.fr/decision/6b23bb6b6c2e17781235de17",
+"resume": "cc – chambre cr"
+},
+{
+"id": "judilibre:6b23bb666c2e17781235ddb3",
+"source": "Judilibre",
+"date": "2026-12-16",
+"titre": "Décision n° 26-84.738 (cc)",
+"matiere": "Pénal",
+"url": "https://www.courdecassation.fr/decision/6b23bb666c2e17781235ddb3",
+"resume": "cc – chambre cr"
+},
+{
+"id": "judilibre:6b23bb606c2e17781235dd36",
+"source": "Judilibre",
+"date": "2026-12-16",
+"titre": "Décision n° 26-84.738 (cc)",
+"matiere": "Pénal",
+"url": "https://www.courdecassation.fr/decision/6b23bb606c2e17781235dd36",
+"resume": "cc – chambre cr"
+},
+{
+"id": "judilibre:6b23bb5a6c2e17781235dcb9",
+"source": "Judilibre",
+"date": "2026-12-16",
+"titre": "Décision n° 26-84.738 (cc)",
+"matiere": "Pénal",
+"url": "https://www.courdecassation.fr/decision/6b23bb5a6c2e17781235dcb9",
+"resume": "cc – chambre cr"
+},
+{
+"id": "judilibre:6b23bb566c2e17781235dc8a",
+"source": "Judilibre",
+"date": "2026-12-16",
+"titre": "Décision n° 26-84.738 (cc)",
+"matiere": "Pénal",
+"url": "https://www.courdecassation.fr/decision/6b23bb566c2e17781235dc8a",
+"resume": "cc – chambre cr"
 },
 {
 "id": "judilibre:6b2107286c2e17781217ce7d",
@@ -91466,6 +91538,15 @@
 "titre": "JORF n°0292 du 15 décembre 2026",
 "matiere": "Journal officiel",
 "url": "https://www.legifrance.gouv.fr/jorf/id/JORFCONT000055253063",
+"resume": "Numéro du Journal officiel de la République française."
+},
+{
+"id": "jorf:JORFCONT000055272695",
+"source": "Journal officiel",
+"date": null,
+"titre": "JORF n°0294 du 17 décembre 2026",
+"matiere": "Journal officiel",
+"url": "https://www.legifrance.gouv.fr/jorf/id/JORFCONT000055272695",
 "resume": "Numéro du Journal officiel de la République française."
 }
 ]
