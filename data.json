@@ -1,6 +1,69 @@
 {
-"maj": "2026-12-17T11:25:33+00:00",
+"maj": "2026-12-18T10:55:05+00:00",
 "items": [
+{
+"id": "judilibre:6b23b7846c2e1778123571bb",
+"source": "Judilibre",
+"date": "2026-12-17",
+"titre": "Décision n° 25-20.745 (cc)",
+"matiere": "Civil",
+"url": "https://www.courdecassation.fr/decision/6b23b7846c2e1778123571bb",
+"resume": "cc – chambre civ2"
+},
+{
+"id": "judilibre:6b23b6546c2e177812352f53",
+"source": "Judilibre",
+"date": "2026-12-17",
+"titre": "Décision n° 25-11.308 (cc)",
+"matiere": "Civil",
+"url": "https://www.courdecassation.fr/decision/6b23b6546c2e177812352f53",
+"resume": "cc – chambre civ2"
+},
+{
+"id": "judilibre:6b23b6506c2e177812352eaf",
+"source": "Judilibre",
+"date": "2026-12-17",
+"titre": "Décision n° 25-16.227 (cc)",
+"matiere": "Civil",
+"url": "https://www.courdecassation.fr/decision/6b23b6506c2e177812352eaf",
+"resume": "cc – chambre civ2"
+},
+{
+"id": "judilibre:6b23b64d6c2e177812352e17",
+"source": "Judilibre",
+"date": "2026-12-17",
+"titre": "Décision n° 25-19.888 (cc)",
+"matiere": "Civil",
+"url": "https://www.courdecassation.fr/decision/6b23b64d6c2e177812352e17",
+"resume": "cc – chambre civ2"
+},
+{
+"id": "judilibre:6b23b7886c2e1778123572a1",
+"source": "Judilibre",
+"date": "2026-12-17",
+"titre": "Décision n° 25-16.486 (cc)",
+"matiere": "Civil",
+"url": "https://www.courdecassation.fr/decision/6b23b7886c2e1778123572a1",
+"resume": "cc – chambre civ2"
+},
+{
+"id": "judilibre:6b23b78e6c2e177812357480",
+"source": "Judilibre",
+"date": "2026-12-17",
+"titre": "Décision n° 25-10.393 (cc)",
+"matiere": "Civil",
+"url": "https://www.courdecassation.fr/decision/6b23b78e6c2e177812357480",
+"resume": "cc – chambre civ2"
+},
+{
+"id": "judilibre:6b23b78b6c2e17781235737e",
+"source": "Judilibre",
+"date": "2026-12-17",
+"titre": "Décision n° 25-14.182 (cc)",
+"matiere": "Civil",
+"url": "https://www.courdecassation.fr/decision/6b23b78b6c2e17781235737e",
+"resume": "cc – chambre civ2"
+},
 {
 "id": "judilibre:6b225c2f6c2e177812258fca",
 "source": "Judilibre",
@@ -218,12 +281,30 @@
 "resume": "cc – chambre cr"
 },
 {
+"id": "judilibre:6b23bb686c2e17781235dde0",
+"source": "Judilibre",
+"date": "2026-12-16",
+"titre": "Décision n° 26-84.738 (cc)",
+"matiere": "Pénal",
+"url": "https://www.courdecassation.fr/decision/6b23bb686c2e17781235dde0",
+"resume": "cc – chambre cr"
+},
+{
 "id": "judilibre:6b2107286c2e17781217ce7d",
 "source": "Judilibre",
 "date": "2026-12-15",
 "titre": "Pour évaluer un préjudice écologique, les juges, qui apprécient souverainement la méthode de calcul qui leur apparaît la plus adaptée, n'ont pas à rappeler l'affectation, prévue par l'article 1249 du code civil, des somm",
 "matiere": "Pénal",
 "url": "https://www.courdecassation.fr/decision/6b2107286c2e17781217ce7d",
+"resume": "cc – chambre cr"
+},
+{
+"id": "judilibre:6b229b5c6c2e177812299f28",
+"source": "Judilibre",
+"date": "2026-12-15",
+"titre": "Décision n° 26-87.161 (cc)",
+"matiere": "Pénal",
+"url": "https://www.courdecassation.fr/decision/6b229b5c6c2e177812299f28",
 "resume": "cc – chambre cr"
 },
 {
@@ -91547,6 +91628,15 @@
 "titre": "JORF n°0294 du 17 décembre 2026",
 "matiere": "Journal officiel",
 "url": "https://www.legifrance.gouv.fr/jorf/id/JORFCONT000055272695",
+"resume": "Numéro du Journal officiel de la République française."
+},
+{
+"id": "jorf:JORFCONT000055279243",
+"source": "Journal officiel",
+"date": null,
+"titre": "JORF n°0295 du 18 décembre 2026",
+"matiere": "Journal officiel",
+"url": "https://www.legifrance.gouv.fr/jorf/id/JORFCONT000055279243",
 "resume": "Numéro du Journal officiel de la République française."
 }
 ]
