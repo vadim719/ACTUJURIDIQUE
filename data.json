@@ -1,5 +1,5 @@
 {
-"maj": "2026-12-18T10:55:05+00:00",
+"maj": "2026-12-19T10:26:34+00:00",
 "items": [
 {
 "id": "judilibre:6b23b7846c2e1778123571bb",
@@ -63,6 +63,15 @@
 "matiere": "Civil",
 "url": "https://www.courdecassation.fr/decision/6b23b78b6c2e17781235737e",
 "resume": "cc – chambre civ2"
+},
+{
+"id": "judilibre:6b23b7806c2e1778123570df",
+"source": "Judilibre",
+"date": "2026-12-17",
+"titre": "Aucune disposition ne contient de mention expresse sur l'application de l'article 1034 du code de procédure civile en Polynésie française et ce texte, qui ne relève pas de la composition, de l'organisation, du fonctionne",
+"matiere": "Immobilier",
+"url": "https://www.courdecassation.fr/decision/6b23b7806c2e1778123570df",
+"resume": "cc – chambre civ3"
 },
 {
 "id": "judilibre:6b225c2f6c2e177812258fca",
@@ -91637,6 +91646,15 @@
 "titre": "JORF n°0295 du 18 décembre 2026",
 "matiere": "Journal officiel",
 "url": "https://www.legifrance.gouv.fr/jorf/id/JORFCONT000055279243",
+"resume": "Numéro du Journal officiel de la République française."
+},
+{
+"id": "jorf:JORFCONT000055295760",
+"source": "Journal officiel",
+"date": null,
+"titre": "JORF n°0296 du 19 décembre 2026",
+"matiere": "Journal officiel",
+"url": "https://www.legifrance.gouv.fr/jorf/id/JORFCONT000055295760",
 "resume": "Numéro du Journal officiel de la République française."
 }
 ]
