@@ -1,5 +1,5 @@
 {
-"maj": "2026-12-19T10:26:34+00:00",
+"maj": "2026-12-20T10:32:54+00:00",
 "items": [
 {
 "id": "judilibre:6b23b7846c2e1778123571bb",
@@ -91655,6 +91655,15 @@
 "titre": "JORF n°0296 du 19 décembre 2026",
 "matiere": "Journal officiel",
 "url": "https://www.legifrance.gouv.fr/jorf/id/JORFCONT000055295760",
+"resume": "Numéro du Journal officiel de la République française."
+},
+{
+"id": "jorf:JORFCONT000055297257",
+"source": "Journal officiel",
+"date": null,
+"titre": "JORF n°0297 du 20 décembre 2026",
+"matiere": "Journal officiel",
+"url": "https://www.legifrance.gouv.fr/jorf/id/JORFCONT000055297257",
 "resume": "Numéro du Journal officiel de la République française."
 }
 ]
